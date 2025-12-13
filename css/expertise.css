@@ -1,0 +1,28 @@
+.expertise-section {
+  padding: 80px 10%;
+  border-bottom: 1px solid #eee;
+}
+
+.expertise-section h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.expertise-section ul {
+  margin-top: 16px;
+}
+
+.expertise-section li {
+  margin-bottom: 8px;
+}
+
+.expertise-hero {
+  padding: 120px 10%;
+  background: #0f172a;
+  color: white;
+}
+
+.expertise-cta {
+  padding: 80px 10%;
+  text-align: center;
+}
